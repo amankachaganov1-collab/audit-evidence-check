@@ -1,0 +1,83 @@
+{
+    "REQ-101":  {
+                    "verdict":  "PASS",
+                    "approver":  {
+                                     "file":  "tickets/REQ-101.txt",
+                                     "line":  4,
+                                     "quote":  "Approved by: Dana Reed"
+                                 },
+                    "approved_on":  {
+                                        "file":  "tickets/REQ-101.txt",
+                                        "line":  5,
+                                        "quote":  "Approved on: 2026-03-02"
+                                    }
+                },
+    "REQ-102":  {
+                    "verdict":  "PASS",
+                    "approver":  {
+                                     "file":  "tickets/REQ-102.txt",
+                                     "line":  4,
+                                     "quote":  "Approved by: Dana Reed"
+                                 },
+                    "approved_on":  {
+                                        "file":  "tickets/REQ-102.txt",
+                                        "line":  5,
+                                        "quote":  "Approved on: 2026-03-12"
+                                    }
+                },
+    "REQ-103":  {
+                    "verdict":  "PASS",
+                    "approver":  {
+                                     "file":  "tickets/REQ-103.txt",
+                                     "line":  4,
+                                     "quote":  "Approved by: Dana Reed"
+                                 },
+                    "approved_on":  {
+                                        "file":  "tickets/REQ-103.txt",
+                                        "line":  5,
+                                        "quote":  "Approved on: 2026-03-10"
+                                    }
+                },
+    "REQ-104":  {
+                    "verdict":  "PASS",
+                    "approver":  {
+                                     "file":  "tickets/REQ-104.txt",
+                                     "line":  4,
+                                     "quote":  "Approved by: Tom Becker"
+                                 },
+                    "approved_on":  {
+                                        "file":  "tickets/REQ-104.txt",
+                                        "line":  5,
+                                        "quote":  "Approved on: 2026-03-13"
+                                    }
+                },
+    "REQ-105":  {
+                    "verdict":  "PASS",
+                    "approver":  {
+                                     "file":  "tickets/REQ-101.txt",
+                                     "line":  4,
+                                     "quote":  "Approved by: Dana Reed"
+                                 },
+                    "approved_on":  {
+                                        "file":  "tickets/REQ-101.txt",
+                                        "line":  5,
+                                        "quote":  "Approved on: 2026-03-02"
+                                    }
+                },
+    "REQ-106":  {
+                    "verdict":  "PASS"
+                },
+    "REQ-108":  {
+                    "verdict":  "PASS",
+                    "approver":  {
+                                     "file":  "tickets/REQ-108.txt",
+                                     "line":  4,
+                                     "quote":  "Approved by: Dana Reed"
+                                 },
+                    "approved_on":  {
+                                        "file":  "tickets/REQ-108.txt",
+                                        "line":  5,
+                                        "quote":  "Approved on: 2026-03-24"
+                                    }
+                }
+}
